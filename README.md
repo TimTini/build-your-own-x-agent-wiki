@@ -1,19 +1,19 @@
 # Build Your Own X - Agent Wiki
 
-AI-agent-friendly wiki/catalog duoc tao tu repository `codecrafters-io/build-your-own-x` de ho tro hoc va chon project reimplement theo muc tieu.
+Wiki/catalog thân thiện cho AI agent, được tạo từ repository `codecrafters-io/build-your-own-x` để hỗ trợ học và chọn project reimplement theo mục tiêu.
 
-## Dung ngay (khong can cai dat)
+## Dùng ngay (không cần cài đặt)
 
-Chi can clone repo nay va doc:
+Chỉ cần clone repo này và đọc:
 
-1. `AGENTS.md` - huong dan cho AI agent
-2. `wiki/build-your-own/README.md` - cach dieu huong wiki
-3. `wiki/build-your-own/catalog.yaml` - danh muc resource co cau truc
-4. Cac topic file trong `wiki/build-your-own/*.md`
+1. `AGENTS.md` - hướng dẫn cho AI agent
+2. `wiki/build-your-own/README.md` - cách điều hướng wiki
+3. `wiki/build-your-own/catalog.yaml` - danh mục resource có cấu trúc
+4. Các topic file trong `wiki/build-your-own/*.md`
 
-Khong can cai package hay chay script de su dung noi dung wiki.
+Không cần cài package hay chạy script để sử dụng nội dung wiki.
 
-## Noi dung chinh
+## Nội dung chính
 
 - Catalog resource: `wiki/build-your-own/catalog.yaml`
 - Learning paths: `wiki/build-your-own/learning-paths.md`
@@ -24,8 +24,8 @@ Khong can cai package hay chay script de su dung noi dung wiki.
   - `blockchain.md`, `game-engine.md`, `networking.md`
   - `search-engine.md`, `text-editor.md`
 
-## Luu y su dung
+## Lưu ý sử dụng
 
-- Khong copy nguyen van tutorial code tu link goc.
-- Uu tien de xuat milestone nho nhat co gia tri.
-- Chon project theo intent, ky nang hien tai, va ngon ngu user dang dung.
+- Không copy nguyên văn tutorial code từ link gốc.
+- Ưu tiên đề xuất milestone nhỏ nhất có giá trị.
+- Chọn project theo intent, kỹ năng hiện tại, và ngôn ngữ user đang dùng.
